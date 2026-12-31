@@ -1,9 +1,6 @@
 name: Purge untagged images from GHCR
 
-on: 
-    workflow_dispatch:
-    schedule:
-      - cron: '1 1 1 * *'
+on: workflow_dispatch
 jobs:
   purge:
     runs-on: ubuntu-latest
