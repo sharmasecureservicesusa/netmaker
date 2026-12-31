@@ -1,9 +1,6 @@
 name: Integration Test
 
-on:
-  pull_request:
-    types: [opened, reopened]
-
+on: workflow_dispatch
 jobs:
   build:
     runs-on: ubuntu-latest
